@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelompok 6</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <h1>Perpustakaan Buku dalam data sederhana</h1>
+
+    <!-- 🔍 Pencarian Buku -->
+    <input type="text" id="searchInput" placeholder="Cari judul buku..." style="width:100%; padding:10px; margin-top:20px;">
+
+    <!-- 📘 Tabel Daftar Buku -->
+    <table id="bookTable">
+        <thead>
+            <tr>
+                <th>Judul Buku</th>
+                <th>Stok</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+
+    <!-- 📗 Tabel Baru: Hanya Daftar Buku -->
+<h2 style="margin-top:40px; color:purple; text-align:center;">Daftar Buku Saja</h2>
+
+<table id="onlyBookTable">
+    <thead>
+        <tr>
+            <th>Judul Buku</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Hanya judul buku -->
+    </tbody>
+</table>
+
+
+    <!-- 📚 Tabel Daftar Peminjaman -->
+    <h2 style="margin-top:40px; color:purple; text-align:center;">Daftar Peminjaman</h2>
+
+    <table id="borrowTable">
+        <thead>
+            <tr>
+                <th>Judul Buku</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Data peminjaman muncul di sini -->
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

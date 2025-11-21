@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    color: purple;
+}
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #a75bff;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+    background-color: rgb(255, 0, 234);
+    color: white;
+}
+
+button:disabled {
+    background-color: #ff8ce6;
+    cursor: not-allowed;
+}
